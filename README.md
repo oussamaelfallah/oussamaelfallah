@@ -1,18 +1,7 @@
-## Hey, I’m Oussama.
+### Hey, I'm Oussama.
 
-I’m a product designer and engineer based in Morocco, with a background in computer science. I work on AI products and spend a lot of time moving between user research, Figma and code.
+Product Design Engineer based in Morocco. I design and build digital products, with a particular interest in AI, interaction design and design systems.
 
-I like to build a working version early. A screen can look right in Figma and still feel slow when you use it. With AI, I’m especially interested in what happens when the model gets something wrong. How do you let someone check the result and fix it without starting over?
+**Stack** — Figma, TypeScript, React, Swift, NestJS.
 
-### What I work with
-
-- **Design** · User research, interaction design, prototyping and design systems in Figma
-- **Languages** · TypeScript, JavaScript and Swift
-- **Web** · React, Tailwind CSS and NestJS
-- **AI** · Data annotation, model fine-tuning and evaluation
-
-### Selected work
-
-[**VinylPlayer ↗**](https://vinylplayer.app/) · I built a music player that turns a Spotify library into a crate of records. Each song gets a band of grooves. The longer the song, the wider the band.
-
-[LinkedIn ↗](https://www.linkedin.com/in/elfallah02/)
+[LinkedIn ↗](https://www.linkedin.com/in/elfallah02/) · [VinylPlayer ↗](https://vinylplayer.app/)
